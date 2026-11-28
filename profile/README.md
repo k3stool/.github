@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="k3stool — El ecosistema TUI para k3s y Homelabs" width="100%" />
+  <img src="./banner.jpeg" alt="k3stool — El ecosistema TUI para k3s y Homelabs" width="100%" />
 </p>
 
 <h3 align="center">El ecosistema TUI para operar clústeres k3s y Homelabs sin accidentes.</h3>
